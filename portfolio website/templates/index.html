@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI/ML Student Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">AI<span>.Student</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#internships">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home-section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h2 class="greeting">Hello, I'm</h2>
+                <h1 class="name">Roopika Nandireddy</h1>
+                <h3 class="typing-text">2nd Year AIML Student <span class="cursor">|</span></h3>
+                <p class="hero-desc">Passionate about building intelligent systems and solving complex problems with
+                    data.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Hire Me</a>
+                    <a href="{{ url_for('static', filename='assets/resume.pdf') }}" download
+                        class="btn btn-secondary">Download Resume <i class="fas fa-download"></i></a>
+                </div>
+                <div class="social-links">
+                    <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <img src="{{ url_for('static', filename='assets/photo.jpeg') }}" alt="Profile Picture">
+                    <div class="glass-decoration"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title reveal">About <span>Me</span></h2>
+            <div class="about-content reveal">
+                <div class="about-text">
+                    <p>I am a second-year student specializing in Artificial Intelligence and Machine Learning. My
+                        journey in tech started with a profound curiosity about how data can be transformed into
+                        actionable insights.</p>
+                    <p>I am constantly learning new algorithms, building predictive models, and working on projects that
+                        challenge my understanding of AI. My goal is to leverage machine learning to create solutions
+                        that make a positive impact.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h4>2+</h4>
+                            <p>Years of Study</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>10+</h4>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>5</h4>
+                            <p>Hackathons</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title reveal">My <span>Skills</span></h2>
+            <div class="skills-grid reveal">
+                <!-- Programming Languages -->
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-tag"><i class="fab fa-python"></i> Python</div>
+                        <div class="skill-tag"><i class="fab fa-js"></i> JavaScript</div>
+                        <div class="skill-tag"><i class="fas fa-code"></i> C++</div>
+                        <div class="skill-tag"><i class="fas fa-database"></i> SQL</div>
+                    </div>
+                </div>
+                <!-- AI & ML -->
+                <div class="skill-category">
+                    <h3>AI & Machine Learning</h3>
+                    <div class="skill-items">
+                        <div class="skill-tag">TensorFlow</div>
+                        <div class="skill-tag">PyTorch</div>
+                        <div class="skill-tag">Scikit-Learn</div>
+                        <div class="skill-tag">Pandas / NumPy</div>
+                        <div class="skill-tag">Computer Vision</div>
+                        <div class="skill-tag">NLP</div>
+                    </div>
+                </div>
+                <!-- Web Development -->
+                <div class="skill-category">
+                    <h3>Web Development</h3>
+                    <div class="skill-items">
+                        <div class="skill-tag"><i class="fab fa-html5"></i> HTML/CSS</div>
+                        <div class="skill-tag"><i class="fab fa-react"></i> React</div>
+                        <div class="skill-tag">Flask</div>
+                        <div class="skill-tag">TailwindCSS</div>
+                    </div>
+                </div>
+                <!-- Professional Skills -->
+                <div class="skill-category">
+                    <h2>Professional Skills</h2>
+                    <div class="skill-circles">
+                        <div class="skill-circle-wrapper">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring-circle-bg" stroke="rgba(255, 255, 255, 0.1)" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring-circle" stroke="var(--accent-primary)" stroke-width="8" fill="transparent" r="52" cx="60" cy="60" style="--percent: 91;"/>
+                            </svg>
+                            <div class="circle-percent">91%</div>
+                            <span class="circle-title">Creativity</span>
+                        </div>
+                        <div class="skill-circle-wrapper">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring-circle-bg" stroke="rgba(255, 255, 255, 0.1)" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring-circle" stroke="var(--accent-primary)" stroke-width="8" fill="transparent" r="52" cx="60" cy="60" style="--percent: 90;"/>
+                            </svg>
+                            <div class="circle-percent">90%</div>
+                            <span class="circle-title">Communication</span>
+                        </div>
+                        <div class="skill-circle-wrapper">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring-circle-bg" stroke="rgba(255, 255, 255, 0.1)" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring-circle" stroke="var(--accent-primary)" stroke-width="8" fill="transparent" r="52" cx="60" cy="60" style="--percent: 92;"/>
+                            </svg>
+                            <div class="circle-percent">92%</div>
+                            <span class="circle-title">Problem Solving</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title reveal">Featured <span>Projects</span></h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card reveal">
+                    <div class="project-img placeholder-img">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Emotion Detection</h3>
+                        <p>An emotion detector is an AI system that analyzes human behavior or communication to predict
+                            emotional states.</p>
+                        <div class="project-tech">
+                            <span>OpenCV</span>
+                            <span>DeepFace</span>
+                            <span>TensorFlow</span>
+                        </div>
+
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card reveal">
+                    <div class="project-img placeholder-img">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Object Detection System</h3>
+                        <p>A real-time computer vision application using YOLOv8 to detect and track objects in video
+                            streams.</p>
+                        <div class="project-tech">
+                            <span>OpenCV</span>
+                            <span>YOLOv8</span>
+                            <span>Python</span>
+                        </div>
+
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card reveal">
+                    <div class="project-img placeholder-img">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Stock Price Predictor</h3>
+                        <p>A machine learning pipeline utilizing LSTM neural networks to forecast stock prices based on
+                            historical data.</p>
+                        <div class="project-tech">
+                            <span>TensorFlow</span>
+                            <span>Pandas</span>
+                            <span>Keras</span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internship Experience Section -->
+    <section id="internships" class="internships-section">
+        <div class="container">
+            <h2 class="section-title reveal">Internship <span>Experience</span></h2>
+            <div class="timeline reveal">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date">June 2025 - August 2025</span>
+                        <h3>Machine Learning Intern</h3>
+                        <h4>TechNova Solutions</h4>
+                        <p>Assisted in data preprocessing and model evaluation for a customer churn prediction project.
+                            Gained hands-on experience with Scikit-learn and AWS cloud infrastructure.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date">Jan 2025 - March 2025</span>
+                        <h3>Data Science Intern</h3>
+                        <h4>DataInsights Co.</h4>
+                        <p>Collaborated with the analytics team to build interactive dashboards using Python and Dash,
+                            providing key metrics for business operations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title reveal">Get In <span>Touch</span></h2>
+            <div class="contact-container reveal">
+                <div class="contact-info glass-card">
+                    <h3>Contact Information</h3>
+                    <p>Feel free to reach out if you want to collaborate on a project, talk about AI, or just say hi!
+                    </p>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>roopikanandireddy17@gmail.com</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>hyderabad,India</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <span>6303776388</span>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper glass-card">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Your Message"
+                                required></textarea>
+                        </div>
+                        <div id="formMessage" class="form-message"></div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message <i
+                                class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Roopika Nandireddy. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+
+</html>
